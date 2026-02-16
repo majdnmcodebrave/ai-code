@@ -1,0 +1,12 @@
+This project is a student productivity web application called FocusFlow.
+It helps students organize tasks, manage study time, and reduce distraction.
+Because students are often overwhelmed with schoolwork and exams, 
+the goal was to create something simple, fast, and actually usable.
+
+v0: Used to generate the initial HTML layout.
+
+GitHub Copilot: Helped write JavaScript logic like event handling.
+
+ChatGPT: Helped with structure, CSS improvements, and feature planning.
+
+Gemini: Used for debugging and responsiveness fixes.

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FocusFlow – Student Productivity Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <h1>📘 FocusFlow</h1>
+    <div class="nav-links">
+      <button class="active" onclick="showSection('planner')">Planner</button>
+      <button onclick="showSection('notes')">Notes</button>
+      <button onclick="showSection('goals')">Goals</button>
+    </div>
+  </nav>
+
+  <!-- PLANNER -->
+  <section id="planner" class="section active">
+    <div class="planner">
+      <div class="card">
+        <div class="calendar-header">
+          <button onclick="changeMonth(-1)">◀</button>
+          <strong id="monthYear"></strong>
+          <button onclick="changeMonth(1)">▶</button>
+        </div>
+        <div class="calendar-grid" id="calendar"></div>
+      </div>
+
+      <div class="card">
+        <h3 id="selectedDate">Select a date</h3>
+        <div class="task-form">
+          <input id="taskInput" placeholder="Add subject / task">
+          <button class="primary" onclick="addTask()">Add</button>
+        </div>
+        <div id="taskList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" class="section">
+    <div class="card">
+      <h3>📝 Study Notes</h3>
+      <textarea id="notesArea" placeholder="Write anything…"></textarea>
+    </div>
+  </section>
+
+  <!-- GOALS -->
+  <section id="goals" class="section">
+    <div class="card">
+      <h3>🎯 Goals</h3>
+      <div class="task-form">
+        <input id="goalInput" placeholder="New goal">
+        <button class="primary" onclick="addGoal()">Add</button>
+      </div>
+      <div id="goalList"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
